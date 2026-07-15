@@ -120,9 +120,8 @@ The CyberShield system performs the following steps:
 
 **Ayvon Joseph Biji**
 
-MSc Cyber Security
 
-University of Aberdeen
+
 
 ---
 

@@ -1,11 +1,6 @@
-# CyberShield-v2project
-Hybrid Phishing Email Detection System using Gmail API, TF-IDF and Random Forest
-
 # CyberShield v2
 
-CyberShield v2 is a hybrid phishing email detection system developed as part of an MSc Cyber Security project.
-
-The system connects to a user's Gmail account using the Gmail API, analyses emails using both rule-based detection and machine learning, and classifies emails as SAFE, SUSPICIOUS, or HIGH RISK. It also provides security recommendations based on the final decision.
+CyberShield v2 is a hybrid phishing email detection system built using Python. The project analyses Gmail emails using both rule-based detection and machine learning to identify potential phishing attacks and provide security recommendations.
 
 ---
 
@@ -48,16 +43,15 @@ CyberShieldV2/
 ├── gmail_fetch.py
 ├── main.py
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
 ```
 
 ---
 
 ## Dataset
 
-The project uses the SMS Spam Collection Dataset for training the Random Forest machine learning model.
-
-Dataset Details:
+The project uses the SMS Spam Collection Dataset to train the machine learning model.
 
 - Total Messages: 5,572
 - Legitimate Messages (Ham): 4,825
@@ -73,46 +67,55 @@ Dataset Details:
 
 ---
 
-## How to Run
+## How It Works
 
-### 1. Install the required packages
+1. Authenticate with Gmail using Google OAuth 2.0.
+2. Retrieve emails from the Gmail inbox.
+3. Perform rule-based analysis using phishing keywords and URL detection.
+4. Convert email text into TF-IDF feature vectors.
+5. Classify emails using the Random Forest model.
+6. Combine rule-based and machine learning results.
+7. Generate a final phishing decision.
+8. Display security recommendations.
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/CyberShield-v2.git
+```
+
+Install the required packages:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Add your Gmail API credentials
+Place your Gmail API `credentials.json` file in the project directory.
 
-Place your `credentials.json` file in the project folder.
-
-### 3. Run the application
+Run the application:
 
 ```bash
 python main.py
 ```
 
-The application will:
-
-- Authenticate with Gmail
-- Retrieve emails
-- Analyse each email
-- Generate phishing detection results
-- Display security recommendations
-
 ---
 
 ## Example Output
 
-The CyberShield system performs the following steps:
+The application performs the following steps:
 
-1. Gmail Authentication
-2. Email Fetching
-3. Rule-Based Detection
-4. Risk Assessment
-5. Machine Learning Prediction
-6. Hybrid Decision
-7. Security Recommendations
-8. Final CyberShield Report
+- Gmail Authentication
+- Email Fetching
+- Rule-Based Detection
+- Risk Assessment
+- Machine Learning Prediction
+- Hybrid Decision
+- Security Recommendations
+- Final CyberShield Report
 
 ---
 
@@ -120,11 +123,10 @@ The CyberShield system performs the following steps:
 
 **Ayvon Joseph Biji**
 
-
-
+GitHub: https://github.com/yourusername
 
 ---
 
-## License
+## Disclaimer
 
-This project was developed for educational and research purposes.
+This project is intended for educational, research, and personal learning purposes. Users must configure their own Gmail API credentials before running the application.
